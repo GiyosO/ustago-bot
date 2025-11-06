@@ -1,0 +1,22 @@
+{
+    "navigation": {
+        "home": "Bosh sahifa",
+        "services": "Xizmatlar",
+        "about": "Biz haqimizda",
+        "contact": "Bog'lanish"
+    },
+    "services": {
+        "construction": "Qurilish xizmatlari",
+        "transportation": "Transport xizmatlari",
+        "farming": "Qishloq xo'jaligi xizmatlari",
+        "daily": "Bir kunlik ishchilar"
+    },
+    "common": {
+        "search": "Qidirish",
+        "book": "Band qilish",
+        "contact": "Bog'lanish",
+        "price": "Narxi",
+        "location": "Manzil",
+        "description": "Tavsif"
+    }
+}

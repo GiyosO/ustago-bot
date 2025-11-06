@@ -1,0 +1,22 @@
+{
+    "navigation": {
+        "home": "Главная",
+        "services": "Услуги",
+        "about": "О нас",
+        "contact": "Контакты"
+    },
+    "services": {
+        "construction": "Строительные услуги",
+        "transportation": "Транспортные услуги",
+        "farming": "Сельскохозяйственные услуги",
+        "daily": "Поденные работники"
+    },
+    "common": {
+        "search": "Поиск",
+        "book": "Забронировать",
+        "contact": "Связаться",
+        "price": "Цена",
+        "location": "Местоположение",
+        "description": "Описание"
+    }
+}
